@@ -6,3 +6,4 @@
 .agents/
 .env.omni
 .omni/collector.json
+.DS_Store
