@@ -2,6 +2,11 @@
 
 **Architecture case study | Energy & utilities | Proposed design**
 
+![Industrial Transformer Condition Monitoring](docs/transformer-condition-monitoring.png)
+
+*Conceptual illustration of transformer condition monitoring for proactive maintenance, operational visibility and early fault detection.*
+
+
 Author: Chris A. Olanrewaju
 
 ## Business problem
