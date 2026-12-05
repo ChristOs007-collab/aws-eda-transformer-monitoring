@@ -65,15 +65,10 @@ The PutEvents API expects Detail as a JSON-encoded string; the example above is 
 ## Architecture decisions
 
 | Decision | Rationale | Trade-off |
-
 |---|---|---|
-
 | Greengrass at edge | Local processing and buffering | Gateway lifecycle and configuration |
-
 | EventBridge + SQS | Content-based routing plus independent buffering | More services and eventual consistency |
-
 | SiteWise over DynamoDB | Industrial asset models and time-series properties | Asset mapping and specialized service costs |
-
 | SNS for alerts | Decoupled notifications | Delivery is not operator acknowledgement |
 
 ## Reliability and delivery semantics
